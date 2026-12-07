@@ -59,6 +59,12 @@ The server is split into focused CommonJS modules under `src/`:
 `server.js` remains the application entry point. The browser assets remain in
 `public/`, and the default JSON data remains in `data/`.
 
+The frontend is organized under `public/`: `js/views/` contains page views,
+`js/components/` contains reusable UI fragments, and the API client, state,
+formatting, event handling, and modal flows are separate modules. CSS is split
+into base, layout, component, and responsive stylesheets and loaded through
+`public/css/style.css`.
+
 ## Test
 
 Run the smoke and trading-flow tests:

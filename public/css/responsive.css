@@ -1,0 +1,2 @@
+@media(max-width:1000px){.layout{grid-template-columns:205px 1fr}.cards{grid-template-columns:repeat(2,1fr)}.section-grid{grid-template-columns:1fr}.content{padding:24px}}
+@media(max-width:720px){.layout{display:block}.sidebar{display:none}.topbar{height:65px;padding:0 17px}.content{padding:20px 15px}.cards{gap:9px}.card{padding:14px}.metric{font-size:20px}.page-head{display:block}.page-head .btn{margin-top:12px}.mobile-menu{display:block}.topbar h2{font-size:16px}.topbar .user-chip span{display:none}}
